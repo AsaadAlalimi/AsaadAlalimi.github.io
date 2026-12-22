@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en" data-look="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asaad Hezam · Product Manager</title><meta name="description" content="Asaad Hezam, product manager with an AI engineering background. Work at Sahm Algo, Saudi Product Heroes and AI projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700;800&family=Hanken+Grotesk:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ===== Look tokens: each look sets hero, accent and heading font, light + dark ===== */
+:root{color-scheme:light;
+--bg:#fff;--bg2:#f4f5f3;--card:#fff;--ink:#121416;--soft:#4f535a;--line:#e2e4e6;
+--fh:"Inter Tight",Inter,system-ui,sans-serif;--fb:Inter,system-ui,sans-serif;--far:"IBM Plex Sans Arabic",Inter,system-ui,sans-serif;
+--r:18px}
+/* white base for all looks; only the accent changes */
+:root{--fh:"Hanken Grotesk",Inter,system-ui,sans-serif;--hero:#fff;--hero-ink:#121214;--hero-soft:#4b4c52;--hero-line:#e6e3dc;--hl:#121214;--hl-ink:#fff;--bg2:#f3f1ec}
+.dk{--hero:#121214;--hero-ink:#f4f2ee;--hero-soft:#b3b0aa;--hero-line:#2b2a27;--hl:#f4f2ee;--hl-ink:#121214;--bg:#121214;--bg2:#1b1a18;--card:#1f1e1c;--ink:#f4f2ee;--soft:#b3b0aa;--line:#2f2e2b}
+[data-look="1"]{--acc:#e0400f;--acc-2:#fde7dd}[data-look="1"].dk{--acc:#ff7a4d;--acc-2:#3a2219}
+[data-look="2"]{--acc:#2453ff;--acc-2:#e6ecff}[data-look="2"].dk{--acc:#8aa2ff;--acc-2:#1c2347}
+[data-look="3"]{--acc:#0a7d52;--acc-2:#ddf3e8}[data-look="3"].dk{--acc:#4fd39a;--acc-2:#12301f}
+.dk{color-scheme:dark}
+/* ===== Base ===== */
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--fb);overflow-x:clip;-webkit-font-smoothing:antialiased}
+:lang(ar) body{font-family:var(--far);line-height:1.8}
+h1,h2,h3,h4{margin:0;font-family:var(--fh);letter-spacing:-.02em;line-height:1.08}
+:lang(ar) :is(h1,h2,h3,h4){font-family:var(--far);letter-spacing:0;line-height:1.3;font-weight:700}
+p{margin:0}a{color:inherit}button{font:inherit;color:inherit}img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.sec{padding-block:clamp(56px,8vw,104px)}
+.alt{background:var(--bg2)}
+.eyebrow{font-size:15px;font-weight:600;color:var(--acc)}
+.sec h2{font-size:clamp(32px,4.4vw,52px)}
+.intro{color:var(--soft);font-size:18px;max-width:60ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;background:none}
+.btn svg{width:16px;height:16px;fill:currentColor}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font-size:14px;padding:5px 12px;border-radius:999px;background:var(--bg2);color:var(--soft);border:1px solid var(--line)}
+.alt .chip{background:var(--card)}
+/* ===== Nav ===== */
+nav{position:sticky;top:0;z-index:10;background:var(--hero);color:var(--hero-ink);border-bottom:1px solid var(--hero-line)}
+nav .wrap{display:flex;align-items:center;gap:6px;min-height:60px}
+nav .me{font-weight:700;font-family:var(--fh);font-size:18px;text-decoration:none;margin-inline-end:auto}
+:lang(ar) nav .me{font-family:var(--far)}
+nav a.l{text-decoration:none;font-size:15px;color:var(--hero-soft);padding:8px 10px;border-radius:8px}
+nav a.l:hover{color:var(--hero-ink)}
+.ib{min-width:44px;height:44px;border-radius:999px;border:1px solid var(--hero-line);background:none;color:var(--hero-ink);display:grid;place-items:center;cursor:pointer;padding:0 12px;font-size:14px;font-weight:600}
+.ib svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.moon{display:none}.dk .sun{display:none}.dk .moon{display:block}
+@media(max-width:760px){nav a.l{display:none}}
+/* ===== Hero (shared) ===== */
+.hero{background:var(--hero);color:var(--hero-ink);overflow:hidden}
+.hero h1{font-size:clamp(40px,6vw,76px);font-weight:800;line-height:1;letter-spacing:-.035em}
+:lang(ar) .hero h1{font-size:clamp(36px,5.2vw,64px);line-height:1.2;letter-spacing:0}
+.hero .sub{color:var(--hero-soft);font-size:18px;max-width:46ch;margin:20px 0 28px}
+.hero .tag{display:inline-flex;gap:8px;align-items:center;border-radius:999px;padding:5px 14px;font-size:14px;font-weight:600;background:var(--hl);color:var(--hl-ink);margin-bottom:22px}
+.hero .tag i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.hero .pri{background:var(--hl);color:var(--hl-ink)}
+.hero .sec2{border-color:var(--hero-line);color:var(--hero-ink)}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px;padding-top:20px;border-top:1px solid var(--hero-line)}
+.figs b{display:block;font:800 clamp(28px,3.4vw,42px)/1 var(--fh);letter-spacing:-.02em}
+.figs span{display:block;font-size:14px;color:var(--hero-soft);margin-top:6px;line-height:1.4}
+.ph{border-radius:24px;overflow:hidden;background:#0b0f17;box-shadow:0 30px 60px -25px rgba(0,0,0,.55);aspect-ratio:9/18.5}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:top}
+.hv{display:none}
+.h2v{display:block}
+/* look 1 */
+.h1v .g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(40px,6vw,88px)}
+.h1v .p3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;direction:ltr}
+.h1v .p3 .ph:nth-child(2){margin-top:-36px}.h1v .p3 .ph:nth-child(3){margin-top:36px}
+.h1v .figs b{color:var(--hl)}
+/* look 2 */
+.h2v .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end;padding-top:clamp(40px,6vw,80px)}
+.h2v h1 u{text-decoration:none;color:var(--acc)}
+.h2v .sub{margin:0 0 20px}
+.h2v .figs{border-color:var(--hero-line)}
+.h2v .figs b{color:var(--acc)}
+.h2v .figs span{color:var(--hero-soft)}
+.stage{margin-top:clamp(28px,4vw,48px);background:var(--bg2);padding:clamp(20px,3vw,40px) max(5vw,16px) 0}
+.stage .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(10px,2vw,24px);align-items:end;direction:ltr}
+.stage .ph{border-radius:22px 22px 0 0;aspect-ratio:9/15}
+.stage .old .ph{opacity:.6;filter:grayscale(.6)}
+.stage .ar{align-self:center;font-size:30px;color:var(--acc);font-weight:800}
+.stage .lb2{font-size:14px;font-weight:600;margin-bottom:8px;color:var(--acc)}
+.stage .old .lb2{color:var(--soft)}
+/* look 3 */
+.h3v .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:end;padding-top:clamp(40px,6vw,80px)}
+.h3v .meimg{display:flex;gap:14px;align-items:center;margin-bottom:24px}
+.h3v .meimg img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--hero-ink)}
+.h3v .meimg span{font-size:15px;color:var(--hero-soft);line-height:1.4}.h3v .meimg b{color:var(--hero-ink);display:block}
+.h3v .p2{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:end;direction:ltr}
+.h3v .p2 .ph{border-radius:26px 26px 0 0;aspect-ratio:9/15}
+.h3v .p2 .ph:first-child{aspect-ratio:9/17}
+.h3v .figs{padding-bottom:40px}
+@media(max-width:860px){
+.h1v .g,.h2v .top,.h3v .g{grid-template-columns:minmax(0,1fr)}
+.h1v .p3{max-width:440px}
+.stage .in{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.stage .x{display:none}
+.h3v .p2{max-width:440px}
+}
+@media(max-width:480px){.figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.figs>div:nth-child(3){grid-column:1/-1}}
+/* ===== Case study ===== */
+.chead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:end}
+.chead h2{max-width:20ch}
+.meta{display:flex;flex-wrap:wrap;gap:6px 24px;color:var(--soft);font-size:15px;margin-top:18px}
+.meta b{color:var(--ink);font-weight:600;margin-inline-end:6px}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);margin-top:40px}
+.kp div{padding:18px 18px 0 0;border-inline-end:1px solid var(--line)}
+:lang(ar) .kp div{padding:18px 0 0 18px}
+.kp div:last-child{border:0}
+.kp b{display:block;font:800 clamp(34px,4.4vw,56px)/1 var(--fh);color:var(--acc);letter-spacing:-.03em}
+.kp span{display:block;font-size:15px;color:var(--soft);margin-top:8px;line-height:1.45}
+@media(max-width:760px){.chead{grid-template-columns:minmax(0,1fr)}.kp{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.kp div:nth-child(2){border:0}}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);margin-top:clamp(48px,6vw,80px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+h3.h{font-size:clamp(22px,2.4vw,28px);margin-bottom:16px}
+.soft{color:var(--soft)}
+.soft+.soft{margin-top:12px}
+details{margin-top:14px}
+summary{cursor:pointer;color:var(--acc);font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center;gap:6px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font-size:20px;line-height:1;width:16px}
+details[open] summary::before{content:"−"}
+.fn{display:grid;gap:14px}
+.fn .r{display:grid;grid-template-columns:minmax(0,1fr) 3.4em;gap:12px;align-items:end;font-size:15px}
+.fn i{display:block;height:12px;border-radius:6px;background:var(--line);margin-top:6px}
+.fn i em{display:block;height:100%;border-radius:6px;background:var(--acc)}
+.fn .v{font-weight:700;text-align:end}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
+.steps>div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.steps b{display:block;font-family:var(--fh);font-size:19px;line-height:1.3;margin-bottom:8px}
+:lang(ar) .steps b{font-family:var(--far)}
+.steps p{color:var(--soft);font-size:16px}
+ul.ls{margin:0;padding-inline-start:1.1em;display:grid;gap:12px;color:var(--soft)}
+ul.ls b{color:var(--ink)}
+/* before/after tabs */
+.ba-h{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;font-size:15px}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cmp{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1.3fr);gap:clamp(16px,3vw,40px);align-items:start}
+@media(max-width:860px){.cmp{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cmp .why{grid-column:1/-1}}
+.cmp{direction:ltr}:lang(ar) .cmp .why{direction:rtl;text-align:right}
+.cmp figure{margin:0;display:grid;gap:8px}
+.cmp figcaption{font-size:14px;font-weight:600;color:var(--soft)}
+.cmp .mine figcaption{color:var(--acc)}
+.zm{padding:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;cursor:zoom-in;background:#0b0f17;aspect-ratio:9/17;display:block;width:100%}
+.zm img{width:100%;height:100%;object-fit:cover;object-position:top}
+.cmp .old .zm{opacity:.75;filter:grayscale(.4)}
+.cmp .why h4{font-size:24px;margin-bottom:14px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
+@media(max-width:700px){.gal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.gal figure{margin:0;display:grid;gap:8px}.gal figcaption{font-size:14px;color:var(--soft)}
+.fine{font-size:14px;color:var(--soft);margin-top:16px}
+.learn{margin-top:clamp(48px,6vw,80px);background:var(--hero);color:var(--hero-ink);border-radius:var(--r);padding:clamp(24px,4vw,48px)}
+.learn h3{font-size:18px;color:var(--hero-soft);margin-bottom:12px;font-family:var(--fb);letter-spacing:0}
+.learn p{font:600 clamp(20px,2.4vw,28px)/1.4 var(--fh);letter-spacing:-.01em;max-width:46ch}
+:lang(ar) .learn p{font-family:var(--far);line-height:1.7}
+.more2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:20px}
+@media(max-width:760px){.more2{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:22px;line-height:1.25}
+.card .m{font-size:14px;color:var(--soft)}
+.card dl{margin:6px 0 0;display:grid;gap:4px}
+.card dt{font-size:14px;font-weight:600;color:var(--acc);margin-top:8px}
+.card dd{margin:0;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:10px}
+/* AI */
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:40px}
+@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat .shots{display:grid;grid-template-columns:1fr 1fr;gap:16px;direction:ltr;max-width:520px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--acc)}
+.live i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.feat h3{font-size:clamp(28px,3.2vw,40px);margin:10px 0}
+.feat p{color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+@media(max-width:860px){.cards{grid-template-columns:minmax(0,1fr)}}
+.soonl{font-size:14px;font-weight:600;color:var(--soft)}
+/* design */
+.sph{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:32px}
+@media(max-width:700px){.sph{grid-template-columns:minmax(0,1fr)}}
+.sph figure{margin:0;display:grid;gap:10px}
+.sph figcaption{font-size:15px;font-weight:600;color:var(--soft)}
+.sph .af figcaption{color:var(--acc)}
+.sph img{width:100%;border-radius:14px;border:1px solid var(--line);aspect-ratio:16/10;object-fit:cover;object-position:top}
+.chg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+@media(max-width:760px){.chg{grid-template-columns:minmax(0,1fr)}}
+.chg b{display:block;margin-bottom:4px}.chg p{color:var(--soft);font-size:16px}
+/* about + timeline */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:start}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+.about .soft{font-size:18px;margin-top:16px}
+.tl{direction:ltr;border:1px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden}
+.track{padding:22px 18px 10px}
+.lanes{display:grid;gap:10px}
+.row{position:relative;height:34px}
+.lane{position:absolute;top:0;bottom:0;border-radius:8px;border:0;cursor:pointer;min-width:12px;padding:0}
+.lane.on{box-shadow:0 0 0 3px color-mix(in srgb,var(--ink) 30%,transparent)}
+.nm{position:absolute;top:0;line-height:34px;white-space:nowrap;font-size:13px;font-weight:600;padding:0 8px;cursor:pointer}
+.years{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));font-size:13px;color:var(--soft);border-top:2px solid var(--ink);margin-top:14px;padding-top:6px}
+.det{padding:18px;border-top:1px solid var(--line);min-height:120px}
+.det b{display:block;font-size:18px}.det small{color:var(--soft);font-size:14px}.det p{color:var(--soft);margin-top:6px;font-size:16px}
+:lang(ar) .det{direction:rtl;text-align:right}
+/* education */
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px)}
+@media(max-width:760px){.edu{grid-template-columns:minmax(0,1fr)}}
+.edu h2{font-size:clamp(28px,3.4vw,40px)}
+.list{list-style:none;padding:0;margin:16px 0 0;border-top:1px solid var(--line)}
+.list li{padding:16px 0;border-bottom:1px solid var(--line)}
+.list li span{display:block;color:var(--soft);font-size:15px}
+.skl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+/* contact */
+.contact{background:var(--hero);color:var(--hero-ink);padding-block:clamp(56px,8vw,112px)}
+.contact h2{font-size:clamp(44px,7vw,88px);font-weight:800;letter-spacing:-.04em;line-height:1}
+:lang(ar) .contact h2{letter-spacing:0;line-height:1.2}
+.contact p{color:var(--hero-soft);font-size:18px;max-width:52ch;margin:18px 0 28px}
+.contact .pri{background:var(--hl);color:var(--hl-ink)}
+.contact .btn:not(.pri){border-color:var(--hero-line);color:var(--hero-ink)}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-block:24px;font-size:14px;color:var(--hero-soft);border-top:1px solid var(--hero-line);margin-top:56px}
+
+/* intro + index + project headers */
+.hello{border-bottom:1px solid var(--line)}
+.ig{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:clamp(28px,6vw,96px);align-items:center;padding-block:clamp(48px,7vw,96px)}
+.ig .pic{border-radius:24px;overflow:hidden;aspect-ratio:4/5;max-width:380px;justify-self:end;background:var(--bg2)}
+.ig .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.hello .sub{font-size:20px;max-width:52ch}
+@media(max-width:760px){.ig{grid-template-columns:minmax(0,1fr)}.ig .pic{order:-1;max-width:160px;justify-self:start;border-radius:50%;aspect-ratio:1}}
+.index{list-style:none;padding:0;margin:32px 0 0;border-top:2px solid var(--ink)}
+.index a{display:grid;grid-template-columns:3em minmax(0,1fr) auto;gap:16px;align-items:center;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+.index a:hover h3{color:var(--acc)}
+.index .no{font:800 22px/1 var(--fh);color:var(--acc)}
+.index h3{font-size:clamp(19px,2vw,24px);line-height:1.3}
+.index .ty{font-size:14px;color:var(--soft);margin-top:4px}
+.index .go{font-size:22px;color:var(--soft)}
+:lang(ar) .index .go{transform:scaleX(-1)}
+.proj{border-top:1px solid var(--line)}
+.ph-h{display:grid;gap:10px;margin-bottom:clamp(28px,4vw,48px);padding-bottom:clamp(20px,3vw,32px);border-bottom:1px solid var(--line)}
+.ph-h .pn{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ph-h .pn b{background:var(--acc);color:#fff;border-radius:999px;padding:3px 12px;font-size:14px}
+.dk .ph-h .pn b{color:#111}
+.ph-h .pn span{font-size:14px;font-weight:600;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.ph-h h2{max-width:24ch}
+.ph-h .pm{color:var(--soft);font-size:15px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
+.duo h3{font-size:20px;margin-bottom:10px}
+.part{padding-block:clamp(40px,6vw,72px)}
+.part+.part{border-top:1px dashed var(--line)}
+.part .ph-h{border:0;padding:0;margin-bottom:clamp(20px,3vw,32px)}
+.part .ph-h h2{font-size:clamp(26px,3vw,36px)}
+.ph-h.big{border:0;margin-bottom:0;padding:0}
+.ph-h.big .intro{margin-top:4px}
+.parts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+@media(max-width:760px){.parts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.parts a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-height:44px}
+.parts a:hover{border-color:var(--acc)}
+.parts small{display:block;color:var(--acc);font-weight:600;font-size:13px}
+.parts b{display:block;font-size:16px;line-height:1.35;margin-top:2px}
+.side{margin-bottom:clamp(28px,4vw,48px)}
+.side h2{margin-top:8px}
+.xp{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,48px)}
+.xp+.xp{margin-top:24px}
+.xh{margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.xh h3{font-size:clamp(26px,3vw,36px)}
+.xh .pm{color:var(--soft);font-size:15px;margin-top:6px}
+.xp h4{font-size:20px;margin-bottom:14px}
+.kp2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.kp2 b{display:block;font:800 clamp(32px,3.6vw,46px)/1 var(--fh);color:var(--acc);letter-spacing:-.02em}
+.kp2 span{display:block;font-size:15px;color:var(--soft);margin-top:6px;line-height:1.45}
+.feat2{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:760px){.feat2{grid-template-columns:minmax(0,1fr)}}
+.feat2 .shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;direction:ltr}
+.feat2 h3{font-size:clamp(26px,3vw,36px);margin:10px 0}
+.cmp2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;max-width:560px;direction:ltr}
+.cmp2 figure{margin:0;display:grid;gap:8px}.cmp2 figcaption{font-size:14px;font-weight:600;color:var(--soft)}.cmp2 .mine figcaption{color:var(--acc)}.cmp2 .old .zm{opacity:.75;filter:grayscale(.4)}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.85);display:none;overflow:auto;padding:56px 16px 24px}
+.lb.on{display:block}
+.lb img{margin:0 auto;max-width:min(430px,100%);border-radius:16px}
+.lb button{position:fixed;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#111;font-size:22px;cursor:pointer}
+/* preview switcher (only for choosing) */
+.pick{position:fixed;z-index:30;bottom:16px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:#111;color:#fff;border-radius:999px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.35);font:600 14px/1 "IBM Plex Sans Arabic",Inter,sans-serif;direction:rtl;max-width:calc(100% - 24px)}
+.pick span{padding:0 10px;opacity:.8;white-space:nowrap}
+.pick button{min-height:44px;padding:0 14px;border-radius:999px;border:0;background:#2a2a2a;color:#fff;cursor:pointer;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.pick button i{width:14px;height:14px;border-radius:50%;border:2px solid #fff}
+.pick button[aria-pressed=true]{background:#fff;color:#111}.pick button[aria-pressed=true] i{border-color:#111}
+@media(max-width:480px){.pick span{display:none}}
+/* v2 components */
+.xp{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,48px)}
+.xp+.xp{margin-top:24px}
+.xh{margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.xh h3{font-size:clamp(26px,3vw,36px)}
+.xh .pm{color:var(--soft);font-size:15px;margin-top:6px}
+.xp h4{font-size:20px;margin-bottom:14px}
+.side{margin-bottom:clamp(28px,4vw,48px)}.side h2{margin-top:8px}
+.res{display:grid;gap:18px}
+.res .big b{display:block;font:800 clamp(44px,5vw,64px)/1 var(--fh);color:var(--acc);letter-spacing:-.02em}
+.res span{display:block;color:var(--soft);font-size:15px;line-height:1.5;margin-top:6px}
+.res .t{border-top:1px solid var(--line);padding-top:14px}
+.res .t b{display:block;font-size:17px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 20px}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;font-size:15px}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ba{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;background:var(--bg2);border-radius:18px;padding:clamp(16px,3vw,32px)}
+@media(max-width:760px){.ba{grid-template-columns:minmax(0,1fr)}}
+.ph2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;direction:ltr;align-items:start}
+.ba figure{margin:0;display:grid;gap:8px}
+.ba figcaption{font-size:14px;font-weight:600;color:var(--soft)}
+.ba .mine figcaption{color:var(--acc)}
+.zm{padding:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:zoom-in;background:#0b0f17;aspect-ratio:9/17;display:block;width:100%}
+.zm img{width:100%;height:100%;object-fit:cover;object-position:top}
+.old .zm{opacity:.8;filter:grayscale(.35)}
+.why h5{margin:0 0 8px;font:700 20px/1.3 var(--fh)}:lang(ar) .why h5{font-family:var(--far)}
+.why p{color:var(--soft)}
+.why .lbl{font-size:13px;font-weight:600;color:var(--acc);margin-bottom:6px}
+.wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;direction:ltr}
+@media(max-width:700px){.wide{grid-template-columns:minmax(0,1fr)}}
+.wide .zm{aspect-ratio:auto;background:#020B1C;max-height:520px}
+.wide .zm img{height:auto;object-fit:contain}
+.wide .stack{display:grid;gap:10px}
+.none{border:1.5px dashed var(--line);border-radius:18px;display:grid;place-items:center;text-align:center;padding:24px;color:var(--soft);font-size:15px;min-height:180px;background:#020B1C;color:#aab3c2}
+.ba.wd{grid-template-columns:minmax(0,1fr)}
+.soonbox{display:flex;gap:10px;align-items:center;margin-top:28px;color:var(--soft);font-size:15px}
+.soonl{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--acc);background:var(--acc-2);border-radius:999px;padding:3px 10px;width:max-content}
+.card .note2{font-size:14px;color:var(--soft);border-top:1px solid var(--line);padding-top:10px;margin-top:4px}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a href="#top" class="me" data-k="name">Asaad Hezam</a>
+<a class="l" href="#pm" data-k="pmE">Product management</a><a class="l" href="#ai" data-k="aiE">AI engineering</a><a class="l" href="#contact" data-k="n5">Contact</a>
+<button class="ib" id="theme" type="button" aria-label="Light or dark"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></button>
+<button class="ib" id="lang" type="button" lang="ar">العربية</button>
+</div></nav>
+
+<header class="hero hello" id="top"><div class="wrap ig">
+<div>
+<span class="tag"><i></i><span data-k="now">Product Manager at Sahm Algo</span></span>
+<h1 data-k="hi1">Hi, I'm Asaad.</h1>
+<p class="sub" data-k="hi3">A product manager with an AI engineering background. I turn messy product data and user feedback into clear decisions, and because I've built AI systems myself, I can take an idea from strategy to something engineers can ship.</p>
+<div class="btns"><a class="btn pri" href="#pm" data-k="seew">See my work</a><a class="btn sec2" href="https://www.linkedin.com/in/asaad-hezam-38a757327/">LinkedIn</a><a class="btn sec2" href="https://github.com/AsaadAlalimi">GitHub</a></div>
+</div>
+<div class="pic"><img src="img/asaad.jpg" alt="Asaad Hezam"></div>
+</div></header>
+
+<section class="sec" id="pm"><div class="wrap">
+<div class="side"><span class="eyebrow" data-k="pmE">Product management</span><h2 data-k="pmH">What I do as a product manager</h2></div>
+
+<article class="xp">
+<div class="xh"><h3 data-k="sahT">Sahm Algo</h3><div class="pm" data-k="sahM">Saudi stock market app, iOS and Android · Product Manager, June 2026 to now</div></div>
+<div class="duo">
+<div><h4 data-k="doH">What I do</h4><ul class="ls" id="sahDo"></ul></div>
+<div><h4 data-k="outH">Results</h4><div class="res">
+<div class="big"><b class="ltr">2×+</b><span data-k="r1">monthly sign-ups compared with the average of the previous 17 months</span></div>
+<div class="t"><b data-k="r2h">A live admin dashboard</b><span data-k="r2">The team's first reliable source of product data, used for everyday decisions.</span></div>
+<div class="t"><b data-k="r3h">Checkout drop-off tracking</b><span data-k="r3">Shows exactly where users stop before paying, so we know what to fix next.</span></div>
+</div><p class="fine" data-k="fine2">Comparison from product analytics. Absolute numbers stay private.</p></div>
+</div>
+<h4 style="margin-top:40px" data-k="baH">The app, before and after my redesign</h4>
+<div class="tabs" role="tablist" id="sTabs"></div><div class="ba" id="sBa"></div>
+</article>
+
+<article class="xp">
+<div class="xh"><h3 data-k="sphT">Saudi Product Heroes</h3><div class="pm" data-k="sphM">Community for Saudi product managers · website redesign proposal</div></div>
+<p class="soft" style="max-width:62ch;margin-bottom:20px" data-k="sphD">I redesigned the community's website so a visitor quickly understands who it's for, what they get, and what to do next. Same brand and look, clearer content and order.</p>
+<div class="tabs" role="tablist" id="pTabs"></div><div class="ba wd" id="pBa"></div>
+<p class="fine"><a href="https://productsheroes.sa/">productsheroes.sa</a></p>
+</article>
+</div></section>
+
+<section class="sec alt" id="ai"><div class="wrap">
+<div class="side"><span class="eyebrow" data-k="aiE">AI engineering</span><h2 data-k="aiH2">What I've built with AI</h2></div>
+<article class="xp feat2">
+<div class="shots"><button type="button" class="zm" data-src="img/ai-3.jpg" aria-label="AI assistant comparing two banks"><img src="img/ai-3.jpg" alt="AI assistant comparing two banks" loading="lazy"></button><button type="button" class="zm" data-src="img/ai-2.jpg" aria-label="AI assistant analysing a stock"><img src="img/ai-2.jpg" alt="AI assistant analysing a stock" loading="lazy"></button></div>
+<div><span class="live"><i></i><span data-k="liveL">Live in the Sahm Algo app</span></span><h3 data-k="aiT2">AI market assistant</h3><p class="soft" data-k="aiD">Answers users' questions about the Saudi market using RAG, AI agents and function calling, connected to the company database and live market data. I built it as an AI engineer (2025 to 2026).</p><div class="tags"><span class="chip">RAG</span><span class="chip">LangGraph</span><span class="chip">Function calling</span><span class="chip">FastAPI</span></div></div>
+</article>
+<p class="soonbox" data-k="soonN">These projects exist, but some are only partly done. I'm gathering, finishing and improving each one, then publishing it on GitHub.</p>
+<div class="cards" id="proj" style="margin-top:16px"></div>
+</div></section>
+
+<section class="sec" id="education"><div class="wrap edu">
+<div><h2 data-k="n4">Education</h2>
+<ul class="list"><li><b data-k="s1">BSc Information Technology</b><span data-k="uni2">Jazan University, Saudi Arabia · 2021 – 2025 · GPA 4.91 / 5</span></li></ul>
+<h3 style="margin-top:40px;font-size:20px" data-k="sk">Skills</h3><div class="skl" id="skl"></div></div>
+<div><h2 data-k="ch">Certificates</h2><ul class="list" id="certs"></ul></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2 data-k="ft">Let's talk product.</h2>
+<p data-k="fl">Always happy to talk about product, AI and FinTech, and open to hearing about interesting opportunities. Based in Saudi Arabia. Arabic and English.</p>
+<div class="btns"><button class="btn pri" id="copy" type="button"><span class="ltr">asaadalalimi2@gmail.com</span></button><a class="btn" href="mailto:asaadalalimi2@gmail.com" data-k="mail">Send email</a><a class="btn" href="https://www.linkedin.com/in/asaad-hezam-38a757327/">LinkedIn</a><a class="btn" href="https://github.com/AsaadAlalimi">GitHub</a></div>
+<footer><span data-k="cp">© 2026 Asaad Hezam</span><span class="ltr">github.com/AsaadAlalimi</span></footer>
+</div></section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button type="button" id="lbx" aria-label="Close">×</button><img id="lbi" alt=""></div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const AR={name:'أسعد حزام',n5:'تواصل',now:'مدير منتج في سهم ألقو',hi1:'أهلا، أنا أسعد.',
+hi3:'مدير منتج بخلفية في هندسة الذكاء الاصطناعي. أحوّل بيانات المنتج وآراء المستخدمين لقرارات واضحة، ولأني بنيت أنظمة ذكاء اصطناعي بنفسي، أقدر آخذ الفكرة من الاستراتيجية لين تصير شي يقدر المهندسين يطلقونه.',
+seew:'شوف أعمالي',pmE:'إدارة المنتجات',pmH:'وش أسوي كمدير منتج',sahT:'سهم ألقو',sahM:'تطبيق للسوق السعودي على iOS وأندرويد · مدير منتج من يونيو 2026 إلى الآن',doH:'وش أسوي',outH:'النتائج',
+r1:'التسجيلات الشهرية مقارنة بمتوسط الـ17 شهر اللي قبل',r2h:'لوحة بيانات مباشرة للإدارة',r2:'أول مصدر موثوق لبيانات المنتج في الفريق، ونعتمد عليها في القرارات اليومية.',r3h:'تتبع التوقف عند الدفع',r3:'يوضح بالضبط وين يوقف المستخدم قبل ما يدفع، فنعرف وش نصلح بعدها.',
+fine2:'مقارنة من تحليلات المنتج، والأرقام الفعلية تبقى خاصة.',baH:'التطبيق قبل وبعد إعادة التصميم',
+sphT:'أبطال المنتجات',sphM:'مجتمع لمدراء المنتجات السعوديين · تصور لإعادة تصميم الموقع',sphD:'أعدت تصميم موقع المجتمع عشان الزائر يفهم بسرعة لمين المجتمع، ووش ياخذ، ووش الخطوة الجاية. نفس الهوية والشكل، بمحتوى وترتيب أوضح.',
+aiE:'هندسة الذكاء الاصطناعي',aiH2:'وش بنيت بالذكاء الاصطناعي',liveL:'يعمل الآن في تطبيق سهم ألقو',aiT2:'المساعد الذكي للسوق',
+aiD:'يجاوب على أسئلة المستخدمين عن السوق السعودي باستخدام RAG والوكلاء الأذكياء واستدعاء الدوال، ومربوط بقاعدة بيانات الشركة وبيانات السوق المباشرة. بنيته كمهندس ذكاء اصطناعي (2025 إلى 2026).',
+soonN:'هذي المشاريع موجودة، بس بعضها ما اكتمل. أجمّع كل واحد وأكمله وأحسّنه، وبعدها أنشره على GitHub.',
+n4:'التعليم',s1:'بكالوريوس تقنية المعلومات',uni2:'جامعة جازان، السعودية · 2021 – 2025 · المعدل 4.91 / 5',sk:'المهارات',ch:'الشهادات',
+ft:'خلنا نتكلم عن المنتجات.',fl:'دايم مستعد للنقاش في المنتجات والذكاء الاصطناعي والتقنية المالية، ومنفتح لسماع الفرص المميزة. مقيم في السعودية. العربية والإنجليزية.',mail:'أرسل إيميل',cp:'© 2026 أسعد حزام',copied:'تم النسخ'};
+const EN={};document.querySelectorAll('[data-k]').forEach(e=>{EN[e.dataset.k]??=e.textContent});EN.copied='Copied';
+const DO=[
+['Own the product end to end: strategy, roadmap, design and analytics, with a mobile and a backend engineer.','مسؤول عن المنتج كامل: الاستراتيجية وخارطة الطريق والتصميم والتحليلات، مع مطور تطبيقات ومهندس باك إند.'],
+['Redesigned the key screens in Figma, from home and Radar to the market, paywall and signup.','أعدت تصميم الشاشات الأساسية في Figma، من الرئيسية والرادار إلى السوق وشاشة الاشتراك والتسجيل.'],
+['Rebuilt product analytics in Amplitude, so the team sees the full path from signup to payment.','أعدت بناء تحليلات المنتج في Amplitude، وصار الفريق يشوف المسار كامل من التسجيل إلى الدفع.'],
+['Made the first minutes easier: simpler login, clearer onboarding, and an AI support chat that hands hard questions to the team.','سهّلت أول دقائق للمستخدم: دخول أبسط، وشرح أوضح، وشات دعم ذكي يحوّل الأسئلة الصعبة للفريق.'],
+['Talk to users by phone and turn what I learn into clear Jira tickets, planned in sprints.','أتكلم مع المستخدمين بالجوال، وأحوّل اللي أتعلمه لتذاكر Jira واضحة نخطط لها في السبرنتات.']];
+const OLD=['Previous design','التصميم السابق'],NEW=['My redesign','تصميمي'],WHY=['Why it helps','وش الفايدة'];
+const SA=[
+{t:['Home','الرئيسية'],o:'old-home',n:'new-home',w:['Home now opens on the user\u2019s own portfolio and how it\u2019s doing, with their stocks on Radar and AI insights one tap away.','Users see what matters to them first, instead of a generic list of signals.'],wa:['الرئيسية صارت تفتح على محفظة المستخدم ووضعها، مع أسهمه اللي على الرادار ورؤى الذكاء الاصطناعي على بعد ضغطة.','المستخدم يشوف اللي يهمه أول شي، بدل قائمة إشارات عامة.']},
+{t:['Radar','الرادار'],o:null,n:'new-radar',w:['A daily list of AI-picked stocks, each with a target, a time window, a confidence level and a "Why on Radar?" explanation. Picks that hit their target are marked clearly.','Users can act on a pick and see why it\u2019s there, which builds trust in the AI.'],wa:['قائمة يومية لأسهم يختارها الذكاء الاصطناعي، لكل سهم هدف ومدة ودرجة ثقة وشرح "ليش على الرادار؟". والأسهم اللي حققت هدفها واضحة.','المستخدم يقدر يتصرف على السهم ويفهم ليش موجود، وهذا يبني ثقته في الذكاء الاصطناعي.']},
+{t:['Market','السوق'],o:'old-market',n:'new-market',w:['A plain stock table became a short market story: the index and market breadth, an AI brief in plain language, and a sector heatmap.','Users understand the day\u2019s market in seconds, instead of scanning rows of numbers.'],wa:['جدول الأسهم صار قصة قصيرة للسوق: المؤشر واتساع السوق، وملخص بالذكاء الاصطناعي بلغة بسيطة، وخريطة حرارية للقطاعات.','المستخدم يفهم وضع السوق اليوم في ثواني، بدل ما يقلّب في صفوف أرقام.']},
+{t:['Trial ended','انتهاء التجربة'],o:'old-paywall',n:'new-paywall',w:['When the free trial ends, the screen lists what the user keeps getting and leaves Radar visible behind the lock.','The value of subscribing is clear at the exact moment the user decides.'],wa:['لما تخلص التجربة المجانية، الشاشة توضح وش يكسب المستخدم لو اشترك، وتخلي الرادار باين خلف القفل.','قيمة الاشتراك واضحة في نفس اللحظة اللي يقرر فيها المستخدم.']},
+{t:['Signup','التسجيل'],o:'old-signup',n:'new-signup',w:['Fewer fields, a +966 prefix with SMS verification, Google and Apple sign-in up front, and an offer that leads with value: Premium free for 3 trading days.','Signing up takes less effort, so more people who download the app actually start using it.'],wa:['حقول أقل، ومفتاح +966 مع تأكيد برسالة، وتسجيل Google وApple في الواجهة، وعرض يبدأ بالقيمة: Premium مجانا 3 أيام تداول.','التسجيل يحتاج جهد أقل، فاللي يحمّل التطبيق يبدأ يستخدمه فعلا.']}];
+const PA=[
+{t:['Top of the page','أول الصفحة'],o:['sph-old-1','sph-old-2'],n:'sph-new-hero',w:['Kept the brand and the look, added the membership price and one clear way to join above the fold, and replaced an outdated claim with a number anyone can verify.','A visitor knows what the community offers and what it costs without scrolling.'],wa:['حافظت على الهوية والشكل، وأضفت سعر العضوية وطريقة انضمام وحدة واضحة في أول الشاشة، وبدّلت رقم قديم برقم يقدر أي أحد يتحقق منه.','الزائر يعرف وش يقدم المجتمع وكم يكلّف بدون ما ينزل.']},
+{t:['Who it\u2019s for','لمين المجتمع'],o:null,n:'sph-new-who',w:['A new section that speaks to each type of visitor, from students to senior product leaders.','People can tell in seconds whether the community is for them.'],wa:['قسم جديد يخاطب كل نوع زائر، من الطالب لين قادة المنتجات.','الزائر يعرف في ثواني إذا المجتمع يناسبه.']},
+{t:['What you get','وش تحصل عليه'],o:null,on:['Before: a short list of services with no clear next step.','قبل: قائمة خدمات قصيرة بدون خطوة واضحة بعدها.'],n:'sph-new-offer',w:['Merged scattered services into four cards, each saying who it\u2019s for and ending in one button.','Every offer leads to a clear action instead of a dead end.'],wa:['دمجت الخدمات المتفرقة في أربع بطاقات، كل وحدة توضح لمين وتنتهي بزر واحد.','كل عرض يوديك لخطوة واضحة بدل ما توقف.']},
+{t:['Membership','العضوية'],o:null,n:'sph-new-member',w:['A new section showing that one lifetime fee covers every course, compared with the price of a single course, and what happens after paying.','The value is obvious before the visitor has to ask.'],wa:['قسم جديد يوضح إن رسوم وحدة مدى الحياة تشمل كل الدورات، مقارنة بسعر دورة وحدة، ووش يصير بعد الدفع.','القيمة واضحة قبل ما يحتاج الزائر يسأل.']}];
+const NONE_S=['New screen. It didn\u2019t exist in the previous design.','شاشة جديدة، ما كانت موجودة في التصميم السابق.'];
+const NONE=['New section. It didn\u2019t exist before.','قسم جديد، ما كان موجود قبل.'];
+const proj=[
+{t:['Crowd management using AI','إدارة الحشود بالذكاء الاصطناعي'],m:['Graduation project · Jazan University','مشروع التخرج · جامعة جازان'],p:['Detects, tracks and counts people in crowded scenes with YOLO, to help manage crowd density.','يكتشف الأشخاص ويتتبعهم ويعدهم في المشاهد المزدحمة باستخدام YOLO، للمساعدة في إدارة كثافة الحشود.'],tools:['YOLO','Object tracking','Computer vision']},
+{t:['Medical insurance fraud detection','كشف الاحتيال في التأمين الطبي'],m:['Big data analytics course','مقرر تحليلات البيانات الضخمة'],p:['A fraud detection pipeline over medical insurance claims, built with PySpark.','نظام لكشف الاحتيال في مطالبات التأمين الطبي مبني بـ PySpark.'],tools:['PySpark','Machine learning','Big data']},
+{t:['KAUST Academy projects','مشاريع أكاديمية كاوست'],m:['KAUST Academy · 2024 – 2025','أكاديمية كاوست · 2024 – 2025'],p:['Deep learning work from the KAUST Academy AI program, including an X-ray fracture classifier and an Arabic handwritten letter search.','أعمال تعلم عميق من برنامج الذكاء الاصطناعي في أكاديمية كاوست، منها مصنف كسور في صور الأشعة وبحث في الحروف العربية المكتوبة بخط اليد.'],tools:['PyTorch','Deep learning','Classic ML']}];
+const SOON=['Coming soon','قريبا'],SOON2=['Being gathered and improved before it goes on GitHub.','أجمّعه وأحسّنه قبل ما ينزل على GitHub.'];
+const certs=[
+[['IBM RAG and Agentic AI','IBM RAG and Agentic AI'],['Professional certificate · 9 courses · Mar 2026','شهادة احترافية · 9 مقررات · مارس 2026']],
+[['KAUST Academy Advanced Artificial Intelligence','برنامج كاوست المتقدم في الذكاء الاصطناعي'],['40-hour program with NTDP · Feb 2025','برنامج 40 ساعة بالشراكة مع NTDP · فبراير 2025']],
+[['KAUST Academy Introductory Artificial Intelligence','برنامج كاوست التمهيدي في الذكاء الاصطناعي'],['40-hour program with NTDP · Jan 2025','برنامج 40 ساعة بالشراكة مع NTDP · يناير 2025']]];
+const skills=[['Product strategy','استراتيجية المنتج'],['Roadmapping','خرائط الطريق'],['Prioritization','ترتيب الأولويات'],['Stakeholder management','إدارة أصحاب المصلحة'],['KPI definition & tracking','تحديد ومتابعة مؤشرات الأداء'],['Agile (sprints)','Agile (سبرنتات)'],'PRDs',['User research','أبحاث المستخدمين'],['Customer interviews','مقابلات العملاء'],['Behavioral analytics','تحليل السلوك'],['GenAI & LLMs','الذكاء التوليدي و LLMs'],'RAG',['AI agents','الوكلاء الأذكياء'],'Python','SQL','FastAPI','LangChain','LangGraph','Git','Docker','Jira','Amplitude','Figma'];
+let cur='en',sa=0,pa=0;
+const R=document.documentElement,$=id=>document.getElementById(id),ix=()=>cur==='ar'?1:0;
+const zm=(f,a,lazy=1)=>`<button type="button" class="zm" data-src="img/${f}.jpg" aria-label="${esc(a)}"><img src="img/${f}.jpg" alt="${esc(a)}"${lazy?' loading="lazy"':''}></button>`;
+const why=(x,i)=>{const w=i?x.wa:x.w;return `<div class="why"><div class="lbl">${WHY[i]}</div><h5>${esc(x.t[i])}</h5><p>${esc(w[0])}</p><p style="margin-top:8px;color:var(--ink);font-weight:600">${esc(w[1])}</p></div>`};
+const tabs=(id,list,sel,key)=>{$(id).innerHTML=list.map((x,k)=>`<button type="button" role="tab" class="tab" data-${key}="${k}" aria-selected="${k===sel}">${esc(x.t[ix()])}</button>`).join('')};
+const drawS=()=>{const i=ix(),x=SA[sa];tabs('sTabs',SA,sa,'s');
+ $('sBa').innerHTML=`<div class="ph2"><figure class="old"><figcaption>${OLD[i]}</figcaption>${x.o?zm(x.o,OLD[i]+': '+x.t[i]):`<div class="none" style="aspect-ratio:9/17;min-height:0">${esc(NONE_S[i])}</div>`}</figure><figure class="mine"><figcaption>${NEW[i]}</figcaption>${zm(x.n,NEW[i]+': '+x.t[i])}</figure></div>${why(x,i)}`};
+const drawP=()=>{const i=ix(),x=PA[pa],cb=['Current site','الموقع الحالي'][i],ca=['My proposal','تصوري'][i];tabs('pTabs',PA,pa,'p');
+ const before=x.o?`<div class="stack">${x.o.map(f=>`<div class="zm" style="cursor:default">${''}<img src="img/${f}.jpg" alt="${esc(cb)}" loading="lazy"></div>`).join('')}</div>`:`<div class="none">${esc((x.on||NONE)[i])}</div>`;
+ $('pBa').innerHTML=`<div class="wide"><figure class="old"><figcaption>${cb}</figcaption>${before}</figure><figure class="mine"><figcaption>${ca}</figcaption>${zm(x.n,ca+': '+x.t[i])}</figure></div>${why(x,i)}`;
+ $('pBa').querySelectorAll('.stack .zm').forEach(z=>{z.style.aspectRatio='auto'})};
+const render=lang=>{
+ cur=lang;const i=ix();R.lang=lang;R.dir=i?'rtl':'ltr';
+ document.querySelectorAll('[data-k]').forEach(e=>{e.textContent=i?(AR[e.dataset.k]??EN[e.dataset.k]):EN[e.dataset.k]});
+ $('lang').textContent=i?'English':'العربية';$('lang').lang=i?'en':'ar';
+ $('sahDo').innerHTML=DO.map(d=>`<li>${esc(d[i])}</li>`).join('');
+ drawS();drawP();
+ $('proj').innerHTML=proj.map(x=>`<article class="card"><span class="soonl">${SOON[i]}</span><h3>${esc(x.t[i])}</h3><div class="m">${esc(x.m[i])}</div><p class="soft">${esc(x.p[i])}</p><div class="tags">${x.tools.map(y=>`<span class="chip">${esc(y)}</span>`).join('')}</div><p class="note2">${SOON2[i]}</p></article>`).join('');
+ $('skl').innerHTML=skills.map(s=>`<span class="chip">${esc(Array.isArray(s)?s[i]:s)}</span>`).join('');
+ $('certs').innerHTML=certs.map(c=>`<li><b>${esc(c[0][i])}</b><span>${esc(c[1][i])}</span></li>`).join('');
+ document.title=i?'أسعد حزام · مدير منتج':'Asaad Hezam · Product Manager';
+};
+R.dataset.look='1';
+const mq=matchMedia('(prefers-color-scheme: dark)');let mode=null;
+const syncT=()=>R.classList.toggle('dk',mode?mode==='dark':(R.dataset.theme?R.dataset.theme==='dark':mq.matches));
+try{cur=localStorage.getItem('lang')||cur;mode=localStorage.getItem('mode')}catch(e){}
+if(/ar/.test(location.hash))cur='ar';
+syncT();mq.addEventListener('change',syncT);
+render(cur);
+$('theme').addEventListener('click',()=>{mode=R.classList.contains('dk')?'light':'dark';syncT();try{localStorage.setItem('mode',mode)}catch(e){}});
+$('lang').addEventListener('click',()=>{render(cur==='ar'?'en':'ar');try{localStorage.setItem('lang',cur)}catch(e){}});
+document.addEventListener('click',e=>{const s=e.target.closest('[data-s]'),p=e.target.closest('[data-p]');if(s){sa=+s.dataset.s;drawS()}if(p){pa=+p.dataset.p;drawP()}});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('asaadalalimi2@gmail.com');const s=$('copy').firstElementChild,o=s.textContent;s.textContent=ix()?AR.copied:EN.copied;setTimeout(()=>s.textContent=o,1500)}catch(e){}});
+const lb=$('lb'),im=$('lbi');
+document.addEventListener('click',e=>{const z=e.target.closest('button.zm');if(z){im.src=z.dataset.src;im.alt=z.getAttribute('aria-label')||'';lb.classList.add('on');lb.scrollTop=0;$('lbx').focus()}else if(e.target===lb||e.target.id==='lbx')lb.classList.remove('on')});
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+}
+</script>
+</body>
+</html>
