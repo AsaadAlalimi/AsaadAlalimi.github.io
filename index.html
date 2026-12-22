@@ -321,7 +321,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding
 @media(max-width:700px){.wide{grid-template-columns:minmax(0,1fr)}}
 .wide .zm{aspect-ratio:auto;background:#020B1C;max-height:520px}
 .wide .zm img{height:auto;object-fit:contain}
-.wide .stack{display:grid;gap:10px}
+.wide .stack{display:grid;gap:10px}.wide{align-items:start}.wide figure{margin:0}@media(min-width:820px){.wide .stack .narrow{width:46%;justify-self:center}}.dn{font-size:13px;color:var(--soft);margin:8px 0 0}
 .none{border:1.5px dashed var(--line);border-radius:18px;display:grid;place-items:center;text-align:center;padding:24px;color:var(--soft);font-size:15px;min-height:180px;background:#020B1C;color:#aab3c2}
 .ba.wd{grid-template-columns:minmax(0,1fr)}
 .soonbox{display:flex;gap:10px;align-items:center;margin-top:28px;color:var(--soft);font-size:15px}
@@ -429,7 +429,7 @@ const SA=[
 const PA=[
 {t:['Top of the page','أول الصفحة'],o:['sph-old-1','sph-old-2'],n:'sph-new-hero',w:['Kept the brand and the look, added the membership price and one clear way to join above the fold, and replaced an outdated claim with a number anyone can verify.','A visitor knows what the community offers and what it costs without scrolling.'],wa:['حافظت على الهوية والشكل، وأضفت سعر العضوية وطريقة انضمام وحدة واضحة في أول الشاشة، وبدّلت رقم قديم برقم يقدر أي أحد يتحقق منه.','الزائر يعرف وش يقدم المجتمع وكم يكلّف بدون ما ينزل.']},
 {t:['Who it\u2019s for','لمين المجتمع'],o:null,n:'sph-new-who',w:['A new section that speaks to each type of visitor, from students to senior product leaders.','People can tell in seconds whether the community is for them.'],wa:['قسم جديد يخاطب كل نوع زائر، من الطالب لين قادة المنتجات.','الزائر يعرف في ثواني إذا المجتمع يناسبه.']},
-{t:['What you get','وش تحصل عليه'],o:['sph-old-3','sph-old-4'],n:'sph-new-offer',w:['The current site splits this into a short list and a separate services grid. I merged them into four cards, each saying who it\u2019s for and ending in one button.','Every offer leads to a clear action instead of a dead end.'],wa:['الموقع الحالي يقسمها لقائمة قصيرة وقسم خدمات منفصل. دمجتها في أربع بطاقات، كل وحدة توضح لمين وتنتهي بزر واحد.','كل عرض يوديك لخطوة واضحة بدل ما توقف.']},
+{t:['What you get','وش تحصل عليه'],o:['sph-old-3','sph-old-4'],dn:['Shown in dark for comparison. On the live site these sections are light.','معروضة بالداكن للمقارنة، وهي في الموقع الحالي فاتحة.'],n:'sph-new-offer',w:['The current site splits this into a short list and a separate services grid. I merged them into four cards, each saying who it\u2019s for and ending in one button.','Every offer leads to a clear action instead of a dead end.'],wa:['الموقع الحالي يقسمها لقائمة قصيرة وقسم خدمات منفصل. دمجتها في أربع بطاقات، كل وحدة توضح لمين وتنتهي بزر واحد.','كل عرض يوديك لخطوة واضحة بدل ما توقف.']},
 {t:['Membership','العضوية'],o:null,n:'sph-new-member',w:['A new section showing that one lifetime fee covers every course, compared with the price of a single course, and what happens after paying.','The value is obvious before the visitor has to ask.'],wa:['قسم جديد يوضح إن رسوم وحدة مدى الحياة تشمل كل الدورات، مقارنة بسعر دورة وحدة، ووش يصير بعد الدفع.','القيمة واضحة قبل ما يحتاج الزائر يسأل.']}];
 const NONE_S=['New screen. It didn\u2019t exist in the previous design.','شاشة جديدة، ما كانت موجودة في التصميم السابق.'];
 const NONE=['New section. It didn\u2019t exist before.','قسم جديد، ما كان موجود قبل.'];
@@ -451,8 +451,8 @@ const tabs=(id,list,sel,key)=>{$(id).innerHTML=list.map((x,k)=>`<button type="bu
 const drawS=()=>{const i=ix(),x=SA[sa];tabs('sTabs',SA,sa,'s');
  $('sBa').innerHTML=`<div class="ph2"><figure class="old"><figcaption>${OLD[i]}</figcaption>${x.o?zm(x.o,OLD[i]+': '+x.t[i]):`<div class="none" style="aspect-ratio:9/17;min-height:0">${esc(NONE_S[i])}</div>`}</figure><figure class="mine"><figcaption>${NEW[i]}</figcaption>${zm(x.n,NEW[i]+': '+x.t[i])}</figure></div>${why(x,i)}`};
 const drawP=()=>{const i=ix(),x=PA[pa],cb=['Current site','الموقع الحالي'][i],ca=['My proposal','تصوري'][i];tabs('pTabs',PA,pa,'p');
- const before=x.o?`<div class="stack">${x.o.map(f=>`<div class="zm" style="cursor:default">${''}<img src="img/${f}.jpg" alt="${esc(cb)}" loading="lazy"></div>`).join('')}</div>`:`<div class="none">${esc((x.on||NONE)[i])}</div>`;
- $('pBa').innerHTML=`<div class="wide"><figure class="old"><figcaption>${cb}</figcaption>${before}</figure><figure class="mine"><figcaption>${ca}</figcaption>${zm(x.n,ca+': '+x.t[i])}</figure></div>${why(x,i)}`;
+ const before=x.o?`<div class="stack">${x.o.map(f=>`<div class="zm${f==='sph-old-4'?' narrow':''}" style="cursor:default">${''}<img src="img/${f}.jpg" alt="${esc(cb)}" loading="lazy"></div>`).join('')}</div>`:`<div class="none">${esc((x.on||NONE)[i])}</div>`;
+ $('pBa').innerHTML=`<div class="wide"><figure class="old"><figcaption>${cb}</figcaption>${before}${x.dn?`<p class="dn" dir="${i?'rtl':'ltr'}">${esc(x.dn[i])}</p>`:""}</figure><figure class="mine"><figcaption>${ca}</figcaption>${zm(x.n,ca+': '+x.t[i])}</figure></div>${why(x,i)}`;
  $('pBa').querySelectorAll('.stack .zm').forEach(z=>{z.style.aspectRatio='auto'})};
 const render=lang=>{
  cur=lang;const i=ix();R.lang=lang;R.dir=i?'rtl':'ltr';
